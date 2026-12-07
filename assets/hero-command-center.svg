@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Abdulrehman Satkut — AI/ML, MLOps, Backend &amp; Platform Engineering</title>
+  <desc id="hero-desc">Animated command center banner featuring a live neural-system topology orbit, terminal header, and key engineering metrics for Abdulrehman Satkut.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#09152b"/>
+    </linearGradient>
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="cyan-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="emerald-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow-sm" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid-bg" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect width="1200" height="400" rx="20"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+      .spin-slow { transform-origin: 225px 218px; animation: spinCW 28s linear infinite; }
+      .spin-rev { transform-origin: 225px 218px; animation: spinCCW 19s linear infinite; }
+      .spin-fast { transform-origin: 225px 218px; animation: spinCW 11s linear infinite; }
+      .pulse-dot { animation: pulse 2.2s ease-in-out infinite; }
+      .blink { animation: blinkCur 1.1s steps(2, start) infinite; }
+      .float-1 { animation: floatY 4.5s ease-in-out infinite; }
+      .float-2 { animation: floatY 5.2s ease-in-out 0.8s infinite; }
+      @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blinkCur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base & Grid -->
+    <rect width="1200" height="400" fill="url(#bg-grad)"/>
+    <rect width="1200" height="400" fill="url(#grid-bg)"/>
+
+    <!-- Ambient Glows -->
+    <circle cx="225" cy="218" r="185" fill="url(#core-glow)"/>
+    <circle cx="980" cy="90" r="220" fill="#8b5cf6" fill-opacity="0.06"/>
+    <circle cx="760" cy="360" r="180" fill="#38bdf8" fill-opacity="0.05"/>
+
+    <!-- Top Terminal Bar -->
+    <rect x="0" y="0" width="1200" height="40" fill="#0d1526" fill-opacity="0.92"/>
+    <line x1="0" y1="40" x2="1200" y2="40" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="26" cy="20" r="5.5" fill="#f43f5e"/>
+    <circle cx="46" cy="20" r="5.5" fill="#fbbf24"/>
+    <circle cx="66" cy="20" r="5.5" fill="#34d399"/>
+    <text x="92" y="24" fill="#94a3b8" font-size="12.5" class="mono">abdulrehman@vit-mumbai: ~/profile/README.md — [MLOps &amp; Systems]</text>
+
+    <!-- Live Status Pill -->
+    <rect x="920" y="9" width="256" height="22" rx="11" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.5"/>
+    <circle cx="936" cy="20" r="4" fill="#34d399" class="pulse-dot"/>
+    <text x="948" y="24" fill="#6ee7b7" font-size="11" font-weight="600" class="mono">OPEN TO INTERNSHIPS · MUMBAI, IN</text>
+
+    <!-- LEFT: Animated Neural / MLOps Orbital Topology -->
+    <g>
+      <!-- Outer Dashed Orbit -->
+      <circle cx="225" cy="218" r="134" fill="none" stroke="#1e3a5f" stroke-width="1.2" stroke-dasharray="6 6" class="spin-slow"/>
+      <!-- Mid Tilted Elliptical Orbits -->
+      <g class="spin-rev">
+        <ellipse cx="225" cy="218" rx="115" ry="44" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(-24 225 218)"/>
+        <ellipse cx="225" cy="218" rx="115" ry="44" fill="none" stroke="#a78bfa" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(36 225 218)"/>
+      </g>
+      <!-- Inner Ring -->
+      <circle cx="225" cy="218" r="72" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="18 8 4 8" stroke-opacity="0.7" class="spin-fast"/>
+      <circle cx="225" cy="218" r="46" fill="#0b1730" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.8"/>
+
+      <!-- Core Node -->
+      <circle cx="225" cy="218" r="24" fill="url(#cyan-violet)" fill-opacity="0.22" stroke="#7dd3fc" stroke-width="1.5" filter="url(#glow-sm)">
+        <animate attributeName="r" values="22;26;22" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="225" y="215" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle" class="mono">CORE</text>
+      <text x="225" y="229" fill="#7dd3fc" font-size="9.5" text-anchor="middle" class="mono">MLOps</text>
+
+      <!-- Orbital Satellite Nodes -->
+      <g class="float-1">
+        <rect x="70" y="114" width="66" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7"/>
+        <text x="103" y="130" fill="#bae6fd" font-size="10.5" font-weight="600" text-anchor="middle" class="mono">FastAPI</text>
+      </g>
+      <g class="float-2">
+        <rect x="314" y="114" width="66" height="24" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.7"/>
+        <text x="347" y="130" fill="#ddd6fe" font-size="10.5" font-weight="600" text-anchor="middle" class="mono">Kafka</text>
+      </g>
+      <g class="float-2">
+        <rect x="66" y="300" width="70" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.7"/>
+        <text x="101" y="316" fill="#a7f3d0" font-size="10.5" font-weight="600" text-anchor="middle" class="mono">K8s/Argo</text>
+      </g>
+      <g class="float-1">
+        <rect x="314" y="300" width="70" height="24" rx="6" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.7"/>
+        <text x="349" y="316" fill="#fde68a" font-size="10.5" font-weight="600" text-anchor="middle" class="mono">XGBoost</text>
+      </g>
+
+      <!-- Animated Packets Traveling to Core -->
+      <path id="p-tl" d="M 136 132 Q 178 158 206 198" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.35"/>
+      <path id="p-tr" d="M 314 132 Q 272 158 244 198" fill="none" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.35"/>
+      <path id="p-bl" d="M 136 306 Q 178 278 206 238" fill="none" stroke="#34d399" stroke-width="1" stroke-opacity="0.35"/>
+      <path id="p-br" d="M 314 306 Q 272 278 244 238" fill="none" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.35"/>
+
+      <circle r="3" fill="#38bdf8" filter="url(#glow-sm)">
+        <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p-tl"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#a78bfa" filter="url(#glow-sm)">
+        <animateMotion dur="2.7s" repeatCount="indefinite" begin="0.5s"><mpath href="#p-tr"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#34d399" filter="url(#glow-sm)">
+        <animateMotion dur="2.2s" repeatCount="indefinite" begin="1.1s"><mpath href="#p-bl"/></animateMotion>
+      </circle>
+      <circle r="3" fill="#fbbf24" filter="url(#glow-sm)">
+        <animateMotion dur="2.9s" repeatCount="indefinite" begin="0.3s"><mpath href="#p-br"/></animateMotion>
+      </circle>
+    </g>
+
+    <!-- RIGHT: Identity, Tagline, KPI Cards & Terminal Prompt -->
+    <g>
+      <text x="450" y="92" fill="#38bdf8" font-size="12" font-weight="600" letter-spacing="2.5" class="mono">// SYSTEMS THAT THINK · LEARN · RECOVER</text>
+      <text x="448" y="142" fill="url(#title-grad)" font-size="44" font-weight="800" letter-spacing="-0.5" class="sans">ABDULREHMAN SATKUT</text>
+      <text x="450" y="174" fill="#cbd5e1" font-size="17" font-weight="500" class="sans">AI/ML, MLOps, Backend &amp; Platform Engineering · B.E. IT @ VIT Mumbai</text>
+
+      <!-- Divider with animated sweep -->
+      <line x1="450" y1="196" x2="1156" y2="196" stroke="#1e293b" stroke-width="1.5"/>
+      <rect x="450" y="195" width="140" height="2.5" rx="1" fill="url(#emerald-cyan)">
+        <animate attributeName="x" values="450;1016;450" dur="6s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- 4 KPI Micro-Cards -->
+      <g>
+        <!-- KPI 1 -->
+        <rect x="450" y="216" width="164" height="78" rx="12" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
+        <text x="466" y="241" fill="#64748b" font-size="10.5" font-weight="600" class="mono">ACADEMIC CGPA</text>
+        <text x="466" y="272" fill="#38bdf8" font-size="25" font-weight="800" class="sans">9.33<tspan fill="#94a3b8" font-size="14" font-weight="600">/10</tspan></text>
+        <text x="466" y="286" fill="#64748b" font-size="10" class="mono">96.58%ile MHT-CET</text>
+
+        <!-- KPI 2 -->
+        <rect x="630" y="216" width="164" height="78" rx="12" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
+        <text x="646" y="241" fill="#64748b" font-size="10.5" font-weight="600" class="mono">GITHUB VELOCITY</text>
+        <text x="646" y="272" fill="#34d399" font-size="25" font-weight="800" class="sans">547<tspan fill="#94a3b8" font-size="14" font-weight="600"> commits</tspan></text>
+        <text x="646" y="286" fill="#64748b" font-size="10" class="mono">last 12 months · 57 repos</text>
+
+        <!-- KPI 3 -->
+        <rect x="810" y="216" width="164" height="78" rx="12" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
+        <text x="826" y="241" fill="#64748b" font-size="10.5" font-weight="600" class="mono">API &amp; MATCHING</text>
+        <text x="826" y="272" fill="#a78bfa" font-size="25" font-weight="800" class="sans">60+<tspan fill="#94a3b8" font-size="14" font-weight="600"> routes</tspan></text>
+        <text x="826" y="286" fill="#64748b" font-size="10" class="mono">73 CI tests · 4-role RBAC</text>
+
+        <!-- KPI 4 -->
+        <rect x="990" y="216" width="166" height="78" rx="12" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
+        <text x="1006" y="241" fill="#64748b" font-size="10.5" font-weight="600" class="mono">MLOPS &amp; STREAM</text>
+        <text x="1006" y="272" fill="#fbbf24" font-size="25" font-weight="800" class="sans">PSI/KS</text>
+        <text x="1006" y="286" fill="#64748b" font-size="10" class="mono">drift · canary · rollback</text>
+      </g>
+
+      <!-- Bottom Interactive-style Terminal Prompt -->
+      <rect x="450" y="314" width="706" height="52" rx="10" fill="#090e1a" stroke="#1e293b" stroke-width="1.2"/>
+      <text x="468" y="344" fill="#34d399" font-size="13" font-weight="700" class="mono">❯</text>
+      <text x="486" y="344" fill="#e2e8f0" font-size="13" class="mono">cat mission.txt</text>
+      <text x="618" y="344" fill="#64748b" font-size="13" class="mono">│</text>
+      <text x="634" y="344" fill="#7dd3fc" font-size="13" class="mono">"Make it useful → Make it observable → Make it self-healing"</text>
+      <rect x="1128" y="331" width="8" height="16" fill="#38bdf8" class="blink"/>
+    </g>
+
+    <!-- Outer Frame Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>

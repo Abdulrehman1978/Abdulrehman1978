@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Abdulrehman Satkut — Technical Capability Matrix</title>
+  <desc id="stack-desc">Six-pillar technical matrix covering Backend and APIs, Databases and Streaming, AI/ML and MLOps, Data Pipelines, Cloud and DevOps, and Monitoring, Testing, and Frontend.</desc>
+
+  <defs>
+    <linearGradient id="t-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a14"/>
+      <stop offset="100%" stop-color="#0d1426"/>
+    </linearGradient>
+    <linearGradient id="scan-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="t-clip"><rect width="1200" height="350" rx="18"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#t-clip)">
+    <rect width="1200" height="350" fill="url(#t-bg)"/>
+
+    <!-- Subtle animated scanner sweep -->
+    <rect x="-260" y="0" width="260" height="350" fill="url(#scan-grad)">
+      <animate attributeName="x" values="-260;1200" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Header -->
+    <text x="36" y="40" fill="#38bdf8" font-size="11.5" font-weight="700" letter-spacing="2" class="mono">ENGINEERING MATRIX · FULL-STACK SYSTEMS</text>
+    <text x="36" y="68" fill="#f8fafc" font-size="22" font-weight="800" class="sans">Production Toolkit Across Backend, Data, AI/ML &amp; Platform</text>
+
+    <!-- 6 Cards: 3x2 Grid -->
+    <!-- Card 1: Languages & Backend -->
+    <rect x="36" y="92" width="364" height="108" rx="12" fill="#0b1322" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="56" cy="114" r="4" fill="#38bdf8"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="68" y="118" fill="#7dd3fc" font-size="12" font-weight="700" class="mono">LANGUAGES &amp; BACKEND APIS</text>
+    <text x="54" y="144" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Python · Java · C / C++ · JS / TS · SQL</text>
+    <text x="54" y="168" fill="#94a3b8" font-size="12" class="sans">FastAPI · Node.js · REST APIs · Celery</text>
+    <rect x="54" y="180" width="328" height="4" rx="2" fill="#1e293b"/>
+    <rect x="54" y="180" width="305" height="4" rx="2" fill="#38bdf8"/>
+
+    <!-- Card 2: Databases & Messaging -->
+    <rect x="418" y="92" width="364" height="108" rx="12" fill="#0b1322" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <circle cx="438" cy="114" r="4" fill="#a78bfa"><animate attributeName="opacity" values="1;0.3;1" dur="2.3s" repeatCount="indefinite"/></circle>
+    <text x="450" y="118" fill="#ddd6fe" font-size="12" font-weight="700" class="mono">DATABASES &amp; EVENT STREAMING</text>
+    <text x="436" y="144" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">PostgreSQL · PostGIS · Redis · Kafka</text>
+    <text x="436" y="168" fill="#94a3b8" font-size="12" class="sans">Qdrant Vector DB · MinIO Object Store</text>
+    <rect x="436" y="180" width="328" height="4" rx="2" fill="#1e293b"/>
+    <rect x="436" y="180" width="296" height="4" rx="2" fill="#a78bfa"/>
+
+    <!-- Card 3: AI/ML & MLOps -->
+    <rect x="800" y="92" width="364" height="108" rx="12" fill="#0b1322" stroke="#34d399" stroke-opacity="0.45"/>
+    <circle cx="820" cy="114" r="4" fill="#34d399"><animate attributeName="opacity" values="1;0.3;1" dur="1.9s" repeatCount="indefinite"/></circle>
+    <text x="832" y="118" fill="#6ee7b7" font-size="12" font-weight="700" class="mono">AI / ML &amp; MLOPS</text>
+    <text x="818" y="144" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">scikit-learn · XGBoost · LangGraph · RAG</text>
+    <text x="818" y="168" fill="#94a3b8" font-size="12" class="sans">MLflow Registry Gates · DVC Versioning</text>
+    <rect x="818" y="180" width="328" height="4" rx="2" fill="#1e293b"/>
+    <rect x="818" y="180" width="300" height="4" rx="2" fill="#34d399"/>
+
+    <!-- Card 4: Data Pipelines -->
+    <rect x="36" y="218" width="364" height="108" rx="12" fill="#0b1322" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <circle cx="56" cy="240" r="4" fill="#fbbf24"><animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
+    <text x="68" y="244" fill="#fde68a" font-size="12" font-weight="700" class="mono">DATA PIPELINES &amp; ORCHESTRATION</text>
+    <text x="54" y="270" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Apache Airflow · dbt · Prefect</text>
+    <text x="54" y="294" fill="#94a3b8" font-size="12" class="sans">Batch Backfills · Data Quality Assertions</text>
+    <rect x="54" y="306" width="328" height="4" rx="2" fill="#1e293b"/>
+    <rect x="54" y="306" width="286" height="4" rx="2" fill="#fbbf24"/>
+
+    <!-- Card 5: Cloud & DevOps -->
+    <rect x="418" y="218" width="364" height="108" rx="12" fill="#0b1322" stroke="#60a5fa" stroke-opacity="0.45"/>
+    <circle cx="438" cy="240" r="4" fill="#60a5fa"><animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <text x="450" y="244" fill="#93c5fd" font-size="12" font-weight="700" class="mono">CLOUD, CONTAINERS &amp; GITOPS</text>
+    <text x="436" y="270" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Docker · Kubernetes · Argo CD · Terraform</text>
+    <text x="436" y="294" fill="#94a3b8" font-size="12" class="sans">GitHub Actions CI/CD · Linux · Git</text>
+    <rect x="436" y="306" width="328" height="4" rx="2" fill="#1e293b"/>
+    <rect x="436" y="306" width="298" height="4" rx="2" fill="#60a5fa"/>
+
+    <!-- Card 6: Monitoring, Testing & Frontend -->
+    <rect x="800" y="218" width="364" height="108" rx="12" fill="#0b1322" stroke="#f43f5e" stroke-opacity="0.45"/>
+    <circle cx="820" cy="240" r="4" fill="#f43f5e"><animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/></circle>
+    <text x="832" y="244" fill="#fda4af" font-size="12" font-weight="700" class="mono">OBSERVABILITY, QA &amp; FRONTEND</text>
+    <text x="818" y="270" fill="#e2e8f0" font-size="13" font-weight="600" class="sans">Prometheus · Grafana · Evidently · pytest</text>
+    <text x="818" y="294" fill="#94a3b8" font-size="12" class="sans">Ruff · mypy · React · Next.js</text>
+    <rect x="818" y="306" width="328" height="4" rx="2" fill="#1e293b"/>
+    <rect x="818" y="306" width="290" height="4" rx="2" fill="#f43f5e"/>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>

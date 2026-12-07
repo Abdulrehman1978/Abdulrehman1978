@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="fraud-title fraud-desc">
+  <title id="fraud-title">Event-Driven Fraud Streaming Pipeline Architecture</title>
+  <desc id="fraud-desc">Animated data flow showing Kafka transaction ingestion, Redis feature enrichment, idempotent consumer scoring, retry and dead-letter queue fault tolerance, and Airflow plus dbt batch backfills.</desc>
+
+  <defs>
+    <linearGradient id="f-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="f-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="f-clip"><rect width="1200" height="360" rx="18"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+      .flow-line { stroke-dasharray: 6 6; animation: fDash 1.3s linear infinite; }
+      .warn-line { stroke-dasharray: 5 5; animation: fDash 1.6s linear infinite; }
+      @keyframes fDash { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#f-clip)">
+    <rect width="1200" height="360" fill="url(#f-bg)"/>
+
+    <!-- Header -->
+    <text x="36" y="40" fill="#a78bfa" font-size="11.5" font-weight="700" letter-spacing="2" class="mono">PROJECT 02 · EVENT-DRIVEN STREAMING</text>
+    <text x="36" y="68" fill="#f8fafc" font-size="22" font-weight="800" class="sans">Real-Time Fraud Streaming, Fault Injection &amp; Backfill Pipeline</text>
+
+    <rect x="936" y="26" width="228" height="28" rx="14" fill="#1e1b4b" fill-opacity="0.65" stroke="#8b5cf6" stroke-opacity="0.55"/>
+    <circle cx="954" cy="40" r="4" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="966" y="44" fill="#ddd6fe" font-size="11" font-weight="600" class="mono">IDEMPOTENT + DLQ READY</text>
+
+    <!-- REAL-TIME STREAMING LANE -->
+    <!-- 1. Txn Stream -->
+    <rect x="36" y="102" width="166" height="92" rx="12" fill="#0b1324" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <text x="52" y="126" fill="#38bdf8" font-size="10.5" font-weight="700" class="mono">PRODUCER</text>
+    <text x="52" y="150" fill="#f1f5f9" font-size="15" font-weight="700" class="sans">Transactions</text>
+    <text x="52" y="172" fill="#94a3b8" font-size="11.5" class="sans">Live event stream</text>
+
+    <!-- 2. Kafka -->
+    <rect x="248" y="102" width="174" height="92" rx="12" fill="#0b1324" stroke="#a78bfa" stroke-opacity="0.6"/>
+    <text x="264" y="126" fill="#a78bfa" font-size="10.5" font-weight="700" class="mono">APACHE KAFKA</text>
+    <text x="264" y="150" fill="#f1f5f9" font-size="15" font-weight="700" class="sans">Event Broker</text>
+    <text x="264" y="172" fill="#94a3b8" font-size="11.5" class="sans">Partitioned topics</text>
+
+    <!-- 3. Idempotent Consumer -->
+    <rect x="468" y="102" width="212" height="92" rx="12" fill="#0b1324" stroke="#34d399" stroke-opacity="0.65"/>
+    <text x="484" y="126" fill="#34d399" font-size="10.5" font-weight="700" class="mono">PYTHON CONSUMER</text>
+    <text x="484" y="150" fill="#f1f5f9" font-size="15" font-weight="700" class="sans">Enrich &amp; Score</text>
+    <text x="484" y="172" fill="#94a3b8" font-size="11.5" class="sans">Dedup + near-RT scoring</text>
+
+    <!-- Redis Cache (Above/Side link to Consumer) -->
+    <rect x="726" y="102" width="194" height="92" rx="12" fill="#160f1c" stroke="#f43f5e" stroke-opacity="0.55"/>
+    <text x="742" y="126" fill="#fb7185" font-size="10.5" font-weight="700" class="mono">REDIS CACHE</text>
+    <text x="742" y="150" fill="#f1f5f9" font-size="15" font-weight="700" class="sans">Feature Store</text>
+    <text x="742" y="172" fill="#94a3b8" font-size="11.5" class="sans">Sub-ms feature lookup</text>
+
+    <!-- PostgreSQL Sink -->
+    <rect x="966" y="102" width="198" height="92" rx="12" fill="#0b1324" stroke="#60a5fa" stroke-opacity="0.6"/>
+    <text x="982" y="126" fill="#60a5fa" font-size="10.5" font-weight="700" class="mono">POSTGRESQL</text>
+    <text x="982" y="150" fill="#f1f5f9" font-size="15" font-weight="700" class="sans">Scored Ledger</text>
+    <text x="982" y="172" fill="#94a3b8" font-size="11.5" class="sans">Audit &amp; fraud verdicts</text>
+
+    <!-- Main Stream Arrows & Animated Packets -->
+    <g fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line">
+      <path id="f-p1" d="M 202 148 L 246 148"/>
+      <path id="f-p2" d="M 422 148 L 466 148"/>
+      <path id="f-p3" d="M 680 148 L 724 148"/>
+      <path id="f-p4" d="M 920 148 L 964 148"/>
+    </g>
+    <circle r="3.5" fill="#38bdf8" filter="url(#f-glow)">
+      <animateMotion dur="3.2s" repeatCount="indefinite" path="M 202 148 L 246 148 M 422 148 L 466 148 M 680 148 L 724 148 M 920 148 L 964 148"/>
+    </circle>
+
+    <!-- FAULT TOLERANCE & DLQ BRANCH -->
+    <path id="dlq-path" d="M 574 194 L 574 236 L 726 236" fill="none" stroke="#fbbf24" stroke-width="1.8" class="warn-line"/>
+    <circle r="3.5" fill="#fbbf24" filter="url(#f-glow)">
+      <animateMotion dur="2.1s" repeatCount="indefinite"><mpath href="#dlq-path"/></animateMotion>
+    </circle>
+
+    <rect x="468" y="214" width="188" height="44" rx="10" fill="#1c1917" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <text x="562" y="233" fill="#fde68a" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">FAULT INJECTION</text>
+    <text x="562" y="249" fill="#d6d3d1" font-size="10.5" text-anchor="middle" class="sans">Duplicates · Malformed · Crash</text>
+
+    <rect x="726" y="214" width="194" height="44" rx="10" fill="#1f1215" stroke="#f43f5e" stroke-opacity="0.6"/>
+    <text x="823" y="233" fill="#fda4af" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">RETRIES + DLQ</text>
+    <text x="823" y="249" fill="#cbd5e1" font-size="10.5" text-anchor="middle" class="sans">Dead-letter queue isolation</text>
+
+    <!-- BATCH & DATA QUALITY LANE (Airflow + dbt) -->
+    <rect x="36" y="278" width="1128" height="60" rx="12" fill="#091122" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="52" y="291" width="160" height="34" rx="8" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="132" y="312" fill="#6ee7b7" font-size="11.5" font-weight="700" text-anchor="middle" class="mono">APACHE AIRFLOW</text>
+
+    <path id="dbt-path" d="M 212 308 L 310 308" fill="none" stroke="#34d399" stroke-width="1.8" class="flow-line"/>
+    <circle r="3" fill="#34d399"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#dbt-path"/></animateMotion></circle>
+
+    <rect x="312" y="291" width="220" height="34" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="422" y="312" fill="#bae6fd" font-size="11.5" font-weight="700" text-anchor="middle" class="mono">dbt MODELS &amp; QUALITY</text>
+
+    <path id="pg-path" d="M 532 308 L 966 308 L 1065 196" fill="none" stroke="#60a5fa" stroke-width="1.6" class="flow-line"/>
+    <circle r="3" fill="#60a5fa"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#pg-path"/></animateMotion></circle>
+
+    <text x="748" y="312" fill="#94a3b8" font-size="11.5" text-anchor="middle" class="sans">Orchestrated batch backfills &amp; automated schema / null / freshness assertions</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>

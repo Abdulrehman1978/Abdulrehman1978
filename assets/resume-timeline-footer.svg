@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">Abdulrehman Satkut — Education, Hackathons &amp; Engineering Timeline</title>
+  <desc id="tl-desc">Animated timeline highlighting MHT-CET 96.58 percentile, Vidyalankar Institute of Technology 9.33 CGPA, Hackathons including Codathon and SIH 2026, and production MLOps systems.</desc>
+
+  <defs>
+    <linearGradient id="tl-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a14"/>
+      <stop offset="100%" stop-color="#0d1527"/>
+    </linearGradient>
+    <linearGradient id="tl-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <clipPath id="tl-clip"><rect width="1200" height="260" rx="18"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#tl-clip)">
+    <rect width="1200" height="260" fill="url(#tl-bg)"/>
+
+    <text x="36" y="38" fill="#34d399" font-size="11.5" font-weight="700" letter-spacing="2" class="mono">MILESTONES &amp; CREDENTIALS</text>
+    <text x="36" y="64" fill="#f8fafc" font-size="21" font-weight="800" class="sans">Engineering Trajectory · 2025 → Present</text>
+
+    <!-- Timeline Track -->
+    <line x1="90" y1="112" x2="1110" y2="112" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="90" y1="112" x2="1110" y2="112" stroke="url(#tl-line)" stroke-width="2.5" stroke-dasharray="8 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.8s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Traveling Pulse -->
+    <circle cy="112" r="5" fill="#38bdf8">
+      <animate attributeName="cx" values="90;1110;90" dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Milestone 1 -->
+    <circle cx="150" cy="112" r="8" fill="#0b1322" stroke="#38bdf8" stroke-width="2.5"/>
+    <rect x="44" y="134" width="248" height="96" rx="12" fill="#0b1322" stroke="#1e293b"/>
+    <text x="60" y="158" fill="#38bdf8" font-size="11" font-weight="700" class="mono">2025 · FOUNDATION</text>
+    <text x="60" y="180" fill="#f1f5f9" font-size="14" font-weight="700" class="sans">MHT-CET 2025 (PCM)</text>
+    <text x="60" y="200" fill="#94a3b8" font-size="12" class="sans">96.58 Percentile · Joined</text>
+    <text x="60" y="216" fill="#94a3b8" font-size="12" class="sans">VIT Mumbai (B.E. IT)</text>
+
+    <!-- Milestone 2 -->
+    <circle cx="445" cy="112" r="8" fill="#0b1322" stroke="#a78bfa" stroke-width="2.5"/>
+    <rect x="320" y="134" width="256" height="96" rx="12" fill="#0b1322" stroke="#1e293b"/>
+    <text x="336" y="158" fill="#a78bfa" font-size="11" font-weight="700" class="mono">ACADEMICS &amp; CERTS</text>
+    <text x="336" y="180" fill="#f1f5f9" font-size="14" font-weight="700" class="sans">9.33 / 10 CGPA</text>
+    <text x="336" y="200" fill="#94a3b8" font-size="12" class="sans">MATLAB · TCS iON · HackerRank</text>
+    <text x="336" y="216" fill="#94a3b8" font-size="12" class="sans">(Python, SQL, AI/ML Basic)</text>
+
+    <!-- Milestone 3 -->
+    <circle cx="745" cy="112" r="8" fill="#0b1322" stroke="#fbbf24" stroke-width="2.5"/>
+    <rect x="604" y="134" width="270" height="96" rx="12" fill="#0b1322" stroke="#1e293b"/>
+    <text x="620" y="158" fill="#fbbf24" font-size="11" font-weight="700" class="mono">2026 · HACKATHONS</text>
+    <text x="620" y="180" fill="#f1f5f9" font-size="14" font-weight="700" class="sans">SIH 2026 &amp; Codathon</text>
+    <text x="620" y="200" fill="#94a3b8" font-size="12" class="sans">Codathon Semifinalist (VIT)</text>
+    <text x="620" y="216" fill="#94a3b8" font-size="12" class="sans">SIH Internal · API Mashup</text>
+
+    <!-- Milestone 4 -->
+    <circle cx="1040" cy="112" r="8" fill="#0b1322" stroke="#34d399" stroke-width="2.5"/>
+    <rect x="902" y="134" width="262" height="96" rx="12" fill="#0b1322" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="918" y="158" fill="#34d399" font-size="11" font-weight="700" class="mono">NOV 2026 – PRESENT</text>
+    <text x="918" y="180" fill="#f1f5f9" font-size="14" font-weight="700" class="sans">Production MLOps</text>
+    <text x="918" y="200" fill="#94a3b8" font-size="12" class="sans">Sentinel &amp; Fraud Streaming</text>
+    <text x="918" y="216" fill="#6ee7b7" font-size="12" class="sans">Seeking Internships 2026/27</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>
