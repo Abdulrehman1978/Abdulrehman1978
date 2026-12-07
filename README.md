@@ -1,125 +1,115 @@
 <div align="center">
 
-  <img src="./assets/hero-command-center.svg" alt="Abdulrehman Satkut — AI/ML, MLOps, Backend & Platform Engineering Command Center" width="100%" />
+  <img src="./assets/hero-command-center.svg" alt="Abdulrehman Satkut — MLOps & Platform Engineer" width="100%" />
 
   <br />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=Self-healing+MLOps+with+MLflow+gates+%26+PSI%2FKS+drift+recovery;Event-driven+Kafka+pipelines+with+idempotent+consumers+%26+DLQs;High-integrity+FastAPI+%2B+PostGIS+backends+with+row-level+locking;Seeking+Backend%2C+AI%2FML%2C+MLOps+%26+DevOps+Internships" alt="Animated engineering focus lines" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=MLOps+%26+Platform+Engineer+%E2%80%94+CI%2FCD%2C+Kubernetes+%26+Drift+Recovery;Backend+%26+Applied+AI%2FML+%E2%80%94+FastAPI%2C+Kafka%2C+PostGIS+%26+XGBoost" alt="Animated role summary" />
   </a>
 
   <br /><br />
 
-  <a href="https://github.com/Abdulrehman1978"><img src="https://img.shields.io/badge/GitHub-Abdulrehman1978-0B1224?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/abdulrehman-satkut/"><img src="https://img.shields.io/badge/LinkedIn-Abdulrehman_Satkut-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="./Abdulrehman%20Satkut%20Resume.pdf"><img src="https://img.shields.io/badge/Résumé-View_PDF-064E3B?style=for-the-badge&logo=readthedocs&logoColor=6EE7B7" alt="View Résumé PDF" /></a>
+  <a href="https://www.linkedin.com/in/abdulrehman-satkut/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:abdulrehmansatkut59@gmail.com"><img src="https://img.shields.io/badge/Email-abdulrehmansatkut59%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>
-  <a href="https://github.com/Abdulrehman1978?tab=repositories"><img src="https://img.shields.io/badge/Repositories-57-0F172A?style=for-the-badge&logo=git&logoColor=A78BFA" alt="Repositories" /></a>
-  <img src="https://img.shields.io/badge/CGPA-9.33%2F10-064E3B?style=for-the-badge&logo=academia&logoColor=6EE7B7" alt="CGPA 9.33/10" />
 
 </div>
 
----
-
-## <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=1&pause=100000&repeat=false&color=38BDF8&width=480&height=34&lines=01+%2F%2F+WHOAMI+%26+RESUME+SNAPSHOT" alt="01 // WHOAMI & RESUME SNAPSHOT" />
-
-I am **Abdulrehman Satkut** — a second-year **B.E. Information Technology** student at **Vidyalankar Institute of Technology, Mumbai** (`2025–2029` · **CGPA 9.33/10** · **MHT-CET 2025: 96.58 percentile**), focused on building **dependable backend services, event-driven data pipelines, CI/CD automation, and monitored ML systems**.
-
-> **Engineering Philosophy:** Software only counts *after* the demo. I design for clear contracts, measurable quality gates, observability (`p50/p95/p99`, drift, audit logs), and graceful recovery when things fail.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Target Roles** | Backend Engineering · AI/ML Engineering · MLOps · DevOps / Platform Internships |
-| **Education** | B.E. Information Technology, Vidyalankar Institute of Technology, Mumbai (`9.33/10 CGPA`) |
-| **Core Focus** | FastAPI microservices, Kafka streaming, XGBoost + MLflow MLOps, Kubernetes / Argo Rollouts |
-| **Location** | Mumbai, India · Open to remote & on-site opportunities |
+<p align="center">
+  <b>Availability:</b> Seeking MLOps, Platform, Backend &amp; AI/ML Internships · <b>Location:</b> Mumbai, India (Open to Remote &amp; On-site) · <a href="https://github.com/Abdulrehman1978"><b>547 contributions in the last year</b></a>
+</p>
 
 ---
 
-## <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=1&pause=100000&repeat=false&color=A78BFA&width=520&height=34&lines=02+%2F%2F+SELECTED+SYSTEMS+%26+ARCHITECTURES" alt="02 // SELECTED SYSTEMS & ARCHITECTURES" />
+## Featured Projects (At a Glance)
 
-### 1. Sentinel — Self-Healing ML Delivery Platform
+| Project | What It Does | My Specific Contribution &amp; Verified Outcomes | Links |
+| :--- | :--- | :--- | :--- |
+| **Sentinel** | Self-healing XGBoost fraud-detection MLOps platform | Built GitHub Actions CI/CD, MLflow AUC/recall registry gates, PSI/KS drift-triggered retraining, Kubernetes canary rollouts with auto-rollback, and Prometheus/Grafana `p50/p95/p99` telemetry | [`Abdulrehman1978/sentinel`](https://github.com/Abdulrehman1978/sentinel) |
+| **KrishiLink 2.0** *(SIH 2026)* | B2B agricultural marketplace (team of 6) | Built **60+ FastAPI REST endpoints**, 4-role RBAC (JWT + Argon2), a **7-factor PostGIS matching engine**, row-locked negotiation-to-escrow state machine, Redis rate limiting, and **73 automated CI tests** | [`omkarambre1/KrishiLink1`](https://github.com/omkarambre1/KrishiLink1) · [`Live App ↗`](https://krishi-link1.vercel.app) |
+| **Fraud Streaming Pipeline** | Near real-time transaction scoring &amp; backfill DAG | Designed Kafka ingestion, Redis feature enrichment, idempotent consumers, retries &amp; dead-letter queues (DLQ) with fault injection, plus Airflow/dbt backfills &amp; data-quality checks | Architecture below ↓ |
+
+---
+
+## 01 // About &amp; Education
+
+I am **Abdulrehman Satkut**, a second-year **B.E. Information Technology** student at **Vidyalankar Institute of Technology, Mumbai** (`2025–2029` · **CGPA: 9.33/10** · **MHT-CET 2025: 96.58 percentile**). My primary focus is **MLOps and Platform Engineering**, backed by hands-on experience in **backend APIs, event-driven streaming, and applied AI/ML**.
+
+---
+
+## 02 // System Architectures &amp; Deep Dives
+
+### Sentinel — Self-Healing ML Delivery Platform
 > **Nov 2026 – Present** · [`github.com/Abdulrehman1978/sentinel`](https://github.com/Abdulrehman1978/sentinel)
 
 <p align="center">
   <img src="./assets/sentinel-architecture.svg" alt="Sentinel Self-Healing ML Delivery Platform animated architecture diagram" width="100%" />
 </p>
 
-An end-to-end **XGBoost fraud-detection MLOps platform** connecting automated training and validation to containerized Kubernetes delivery, live observability, and drift-triggered recovery.
-
 <details>
-<summary><b>Architecture & Engineering Highlights (Click to expand)</b></summary>
+<summary><b>Technical Details &amp; Stack (Click to expand)</b></summary>
 
-- **Automated CI/CD & Quality Gates:** Automated testing, container builds, and deployments on every merge with **GitHub Actions**; enforced **MLflow** model registry gates for **AUC and recall thresholds** before promotion.
-- **Self-Healing Canary & Drift Loop:** Implemented data/prediction drift detection using **PSI and KS statistical tests** to trigger retraining automatically, paired with **canary deployments** and **automatic rollback** on failed health checks.
-- **Full Telemetry:** Instrumented API **p50 / p95 / p99 latency** and error rates with **Prometheus** and **Grafana**, provisioned via **Terraform**.
+- **CI/CD &amp; Model Registry Gates:** Automated testing, container builds, and deployments on merge with **GitHub Actions**; enforced **MLflow** registry gates for **AUC and recall thresholds**.
+- **Drift Detection &amp; Canary Recovery:** Implemented **PSI/KS statistical drift tests** to trigger retraining automatically, with **Kubernetes canary deployments** and **automatic rollback** on failed health checks.
+- **Observability &amp; IaC:** Instrumented API **p50 / p95 / p99 latency** and error rates with **Prometheus** and **Grafana**, provisioned via **Terraform**.
 - **Stack:** `Python` · `FastAPI` · `XGBoost` · `MLflow` · `Docker` · `Kubernetes` · `GitHub Actions` · `Prometheus` · `Grafana` · `Terraform`
 
 </details>
 
 ---
 
-### 2. Event-Driven Fraud Streaming Pipeline
-> **Nov 2026 – Present** · Near Real-Time Scoring, Fault Injection & Batch Backfills
+### Event-Driven Fraud Streaming Pipeline
+> **Nov 2026 – Present** · Near Real-Time Scoring, Fault Injection &amp; Batch Backfills
 
 <p align="center">
   <img src="./assets/fraud-streaming-dag.svg" alt="Event-Driven Fraud Streaming Pipeline animated DAG diagram" width="100%" />
 </p>
 
-A resilient **Kafka-based transaction streaming pipeline** engineered for sub-second feature enrichment, fault-tolerant consumption, and automated warehouse data-quality checks.
-
 <details>
-<summary><b>Architecture & Engineering Highlights (Click to expand)</b></summary>
+<summary><b>Technical Details &amp; Stack (Click to expand)</b></summary>
 
-- **Near Real-Time Enrichment & Scoring:** Designed a **Kafka** pipeline ingesting live transactions, enriching events with **Redis-cached features**, and scoring them in near real time.
-- **Fault Tolerance & Chaos Testing:** Built **idempotent consumers**, bounded retries, and **dead-letter queues (DLQ)**; implemented fault injection scenarios for consumer crashes, duplicate deliveries, and malformed payloads.
-- **Batch Backfills & Data Quality:** Orchestrated scheduled historical backfills and automated **dbt** data-quality assertions with **Apache Airflow**.
+- **Streaming &amp; Feature Enrichment:** Designed a **Kafka** pipeline ingesting transactions, enriching events with **Redis-cached features**, and scoring them in near real time.
+- **Resilience &amp; Fault Injection:** Implemented **idempotent consumers**, retries, and **dead-letter queues (DLQ)**; built fault injection for consumer failures, duplicate deliveries, and malformed messages.
+- **Batch &amp; Data Quality:** Orchestrated batch backfills and automated **dbt** data-quality checks with **Apache Airflow**.
 - **Stack:** `Kafka` · `Python` · `PostgreSQL` · `Redis` · `Apache Airflow` · `dbt` · `Docker Compose`
 
 </details>
 
 ---
 
-### 3. KrishiLink 2.0 — Agricultural Marketplace Platform
+### KrishiLink 2.0 — Agricultural Marketplace Platform
 > **SIH 2026 (Internal Round) · Team of 6** · [`omkarambre1/KrishiLink1`](https://github.com/omkarambre1/KrishiLink1) · [`Live App ↗`](https://krishi-link1.vercel.app)
 
 <p align="center">
   <img src="./assets/krishilink-engine.svg" alt="KrishiLink 2.0 7-Factor Geospatial Matching and Row-Locked Escrow State Machine diagram" width="100%" />
 </p>
 
-A production-grade B2B agricultural marketplace connecting **Farmers, Buyers, FPOs, and Admins** with explainable geospatial matching and concurrency-safe negotiation workflows.
-
 <details>
-<summary><b>Architecture & Engineering Highlights (Click to expand)</b></summary>
+<summary><b>Technical Details &amp; Stack (Click to expand)</b></summary>
 
-- **60+ REST Endpoints & RBAC:** Built **60+ FastAPI endpoints** with four-role access control (`Farmer`, `Buyer`, `FPO`, `Admin`), **JWT authentication**, and **Argon2** password hashing.
-- **7-Factor Explainable Matching + Row Locking:** Engineered a **7-factor, 100-point explainable matching engine** powered by **PostGIS** spatial distance queries, and used **PostgreSQL row-level locking** in the negotiation-to-escrow state machine to eliminate double allocation.
-- **Production Safeguards:** Added **Redis** sliding-window rate limiting, **idempotency keys**, **transactional outbox** notifications, and immutable state-change audit logs.
-- **Verified Quality:** Passed **73 automated unit, integration, concurrency, and multi-role tests** with automated `Ruff`, `mypy`, `Alembic`, `pytest`, and Docker builds in CI.
+- **Backend &amp; Security:** Built **60+ FastAPI REST endpoints** with four-role access (`Farmer`, `Buyer`, `FPO`, `Admin`), **JWT authentication**, and **Argon2** hashing.
+- **Matching &amp; Concurrency:** Built a **7-factor, 100-point explainable matching engine** using **PostGIS** distance queries, with **row-level locking** in the negotiation-to-escrow state machine to prevent double allocation.
+- **Reliability &amp; CI:** Added **Redis** sliding-window rate limits, **idempotency keys**, **transactional outbox** notifications, and state-change audit logs; passed **73 automated unit, integration, concurrency, and multi-role tests** (`Ruff`, `mypy`, `Alembic`, `pytest`, Docker builds in CI).
 - **Stack:** `FastAPI` · `PostgreSQL` · `PostGIS` · `Redis` · `Celery` · `React` · `Docker` · `GitHub Actions`
 
 </details>
 
 ---
 
-## <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=1&pause=100000&repeat=false&color=34D399&width=460&height=34&lines=03+%2F%2F+TECHNICAL+CAPABILITY+MATRIX" alt="03 // TECHNICAL CAPABILITY MATRIX" />
+## 03 // Technical Capability Matrix
 
 <p align="center">
   <img src="./assets/tech-radar-matrix.svg" alt="Abdulrehman Satkut 6-pillar technical capability matrix" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,java,c,cpp,js,ts,react,nextjs,postgres,redis,kafka,docker,kubernetes,terraform,githubactions,prometheus,grafana,linux,git&perline=10" alt="Technical stack icons" />
-</p>
-
 ---
 
-## <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=1&pause=100000&repeat=false&color=FBBF24&width=480&height=34&lines=04+%2F%2F+MILESTONES%2C+HACKATHONS+%26+CERTS" alt="04 // MILESTONES, HACKATHONS & CERTS" />
+## 04 // Milestones, Hackathons &amp; Certifications
 
 <p align="center">
   <img src="./assets/resume-timeline-footer.svg" alt="Abdulrehman Satkut education, hackathons, and certifications timeline" width="100%" />
 </p>
-
-<div align="center">
 
 | Category | Highlights |
 | :--- | :--- |
@@ -127,10 +117,8 @@ A production-grade B2B agricultural marketplace connecting **Farmers, Buyers, FP
 | **Hackathons** | **Codathon** (VIT) — *Semifinalist* · **Smart India Hackathon 2026** (Internal Round) — *KrishiLink 2.0 (Team of 6)* · **API Mashup Hackathon** — *Participant* |
 | **Certifications** | **MATLAB Certification** · **TCS iON Soft Skills** · **HackerRank** Python (Basic), SQL (Basic), AI/ML (Basic) |
 
-</div>
-
 ---
 
 <div align="center">
-  <sub><b>Abdulrehman Satkut</b> · Mumbai, India · <a href="mailto:abdulrehmansatkut59@gmail.com">abdulrehmansatkut59@gmail.com</a> · <a href="https://github.com/Abdulrehman1978">GitHub</a> · <a href="https://www.linkedin.com/in/abdulrehman-satkut/">LinkedIn</a></sub>
+  <sub><b>Abdulrehman Satkut</b> · MLOps &amp; Platform Engineer · Mumbai, India · <a href="mailto:abdulrehmansatkut59@gmail.com">abdulrehmansatkut59@gmail.com</a> · <a href="https://github.com/Abdulrehman1978">GitHub</a> · <a href="https://www.linkedin.com/in/abdulrehman-satkut/">LinkedIn</a></sub>
 </div>
